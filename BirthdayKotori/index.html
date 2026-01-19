@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Kotori - 20歳おめでとう</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="バースデーメッセージ">
+        <div class="hero-content">
+            <h1 class="hero-title" data-animate="title">HAPPY BIRTHDAY</h1>
+            <p class="hero-subtitle" data-animate="subtitle">成人・二十歳おめでとう</p>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+        </div>
+    </section>
+
+    <!-- Gift Box Section -->
+    <section class="gift-section" aria-label="プレゼントボックス">
+        <button class="gift-box" id="giftBox" aria-label="プレゼントボックスをクリック">
+            <img src="./images/gift-box.png" alt="プレゼントボックス" class="gift-image">
+        </button>
+        <p class="gift-hint">クリック</p>
+
+        <!-- Ticket displayed in gift section -->
+        <div class="ticket-in-gift" id="ticketInGift">
+            <div class="ticket" id="ticketElement" role="button" tabindex="0" aria-label="旅行チケット、クリックでダウンロード">
+                <img src="./images/ticket.png" alt="旅行チケット" class="ticket-image">
+                <div class="ticket-label">クリックしてダウンロード</div>
+            </div>
+
+            <div class="ticket-details" id="ticketDetails">
+                <p class="ticket-text">
+                    ってことで、一緒に行こうって言っていた旅行で、成人20歳のお祝いをさせてね❤️
+                </p>
+                <p class="ticket-text">
+                    誕生日とはかなり間が空いちゃうけど...ごめんね(涙)
+                </p>
+
+                <div class="ticket-actions">
+                    <a href="#" id="downloadBtn" class="action-btn download-btn" download="trip_ticket.png" aria-label="チケットをダウンロード">
+                        ダウンロード
+                    </a>
+                    <a href="#" id="openBtn" class="action-btn open-btn" target="_blank" rel="noopener noreferrer" aria-label="チケットを新しいタブで開く">
+                        新しいタブで開く
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./script.js"></script>
+</body>
+</html>
